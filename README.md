@@ -2,11 +2,11 @@
 
 Public, transparent, versioned credit-card rules database for StmtForge.
 
-This repository contains machine-readable card benefit rules used by the StmtForge optimizer. It is intentionally independent from the StmtForge core package so rules can be updated faster than application releases.
+This repository contains machine-readable card benefit rules used by the StmtForge optimizer. It is intentionally kept as a source repository that StmtForge clones locally during `stmtforge init`.
 
 ## Why This Repository Exists
 
-- Independent release cycle for card rules and corrections
+- Independent git history for card rules and corrections
 - Public audit trail for every rules change
 - Community contributions with maintainer review
 - Offline-first consumption by StmtForge clients after local sync
@@ -50,12 +50,12 @@ This repository does not store:
 
 Rules versioning uses date-based immutable snapshots.
 
-- Stable release example: 2026.05.25
-- Beta release example: 2026.05.25-beta.1
+- Stable snapshot example: 2026.05.25
+- Beta snapshot example: 2026.05.25-beta.1
 
 Compatibility is declared by a manifest field such as:
 
-- min_stmtforge_core: >=0.1.2
+- min_stmtforge_core: >=1.0.0
 - schema_version: card-rule.v1
 
 ## Trust and Integrity
@@ -74,9 +74,10 @@ Expected client flow:
 
 1. pip install stmtforge
 2. stmtforge init
-3. stmtforge cards update --channel stable
+3. git -C data/cards-db pull
+4. stmtforge init
 
-The update command downloads a signed snapshot, verifies checksums, and stores it locally for offline use.
+The local clone remains the source of truth; `stmtforge init` copies the active rules snapshot into `data/cards/` for offline use.
 
 ## Quality Gates
 
