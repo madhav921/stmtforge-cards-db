@@ -21,6 +21,7 @@ This repository stores:
 - Rule schemas and compatibility metadata
 - Release manifests and checksums
 - CI validation policies
+- Pytest smoke tests and validation scripts
 
 This repository does not store:
 
@@ -33,7 +34,7 @@ This repository does not store:
 - rules/cards/: All card rule YAML files
 - schemas/: JSON Schemas for rule validation
 - scripts/: Validation and release tooling
-- tests/: Data quality and semantic tests
+- tests/: Smoke tests for manifest/rules integrity
 - .github/workflows/: CI pipelines
 
 ## Rule Update Lifecycle
@@ -49,8 +50,8 @@ This repository does not store:
 
 Rules versioning uses date-based immutable snapshots.
 
-- Stable release example: 2026.05.24
-- Beta release example: 2026.05.24-beta.1
+- Stable release example: 2026.05.25
+- Beta release example: 2026.05.25-beta.1
 
 Compatibility is declared by a manifest field such as:
 
@@ -76,6 +77,15 @@ Expected client flow:
 3. stmtforge cards update --channel stable
 
 The update command downloads a signed snapshot, verifies checksums, and stores it locally for offline use.
+
+## Quality Gates
+
+Every pull request should pass:
+
+- `python scripts/validate_rules.py`
+- `pytest -q`
+
+This keeps the repository both machine-validated and contributor-friendly.
 
 ## Contribution
 
