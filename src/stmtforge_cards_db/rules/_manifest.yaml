@@ -1,0 +1,71 @@
+version: 2026.05.25
+channel: stable
+schema_version: card-rule.v1
+min_stmtforge_core: '>=1.0.0'
+generated_at: '2026-05-25T00:00:00Z'
+notes: First stable cards-db release aligned with stmtforge 1.0.0.
+files:
+- path: rules/cards/_point_values.yaml
+  sha256: df1b9be9439379adbea8db2071550497e31e5e0453824cf86fd22eb976de2c76
+- path: rules/cards/_schema.yaml
+  sha256: 79582499518a4117e9049622d0af3ee3f137b08ee37fd715bd4717040132c31a
+- path: rules/cards/amex_mrcc.yaml
+  sha256: d0412626e50ea6f5ca3b74320986b5942470f728d24e488d1f45229448c1e922
+- path: rules/cards/amex_platinum_travel.yaml
+  sha256: 6ecd359a2c636bf208ecdb241204266c96f7bfe99bb38ebe6dd90fa86c1c8e75
+- path: rules/cards/axis_ace.yaml
+  sha256: f8561bdc25bee3d038ea6f3437b60cea7ee9801789ce7374e76c618d95967f22
+- path: rules/cards/axis_flipkart.yaml
+  sha256: c88f84a3477d64e3832dda15cfce04184448371f96b0ae4c597b387f66ef2341
+- path: rules/cards/axis_magnus.yaml
+  sha256: cb619d72770ba517ecb15d172f2278fac6251d3140f943fba56584388d7da09b
+- path: rules/cards/axis_miles_and_more.yaml
+  sha256: d735c12ea7432461789a8af5e6421c0104a7e66ca48b173fb97bf7a7ea87a325
+- path: rules/cards/axis_neo.yaml
+  sha256: 1312347cd4fff7cbee014260a530a49b013be77f008ed323220580e2bcdac6aa
+- path: rules/cards/csb_edge.yaml
+  sha256: 2b965783e9d0d3b95040ccef31eba00a9e29f8c79e616140809348d684e02565
+- path: rules/cards/federal_scapia.yaml
+  sha256: 1d47256df59dd15d3c60804079915dc7a8f482f7189d727e9757d18e4cfb1ef7
+- path: rules/cards/federal_signet.yaml
+  sha256: 3572b472fde22e92b3624342c4b15a94458a4423f3b1361bc33b21f1dc85ea1f
+- path: rules/cards/hdfc_infinia.yaml
+  sha256: 6b23647722e956f1c7ce77e6d04a72b08b14bebd05c18e052fcf69af40b41812
+- path: rules/cards/hdfc_millennia.yaml
+  sha256: 007f65b414f7a93dadfab0b6c9bea6c7a20e2ba4b5bf2fcde13d3347fb0e3332
+- path: rules/cards/hdfc_moneyback_plus.yaml
+  sha256: 4235a49dedc6190ade2935abf3d1807cbb5c00d648b428202dae1b04fe7b17f9
+- path: rules/cards/hdfc_regalia.yaml
+  sha256: 95f8719595903107ea280e35f871d99dd658d0ec0a4aebebcf3eaf3db22828c4
+- path: rules/cards/hdfc_swiggy.yaml
+  sha256: db12bd5b9118aa1588ad3f4a9efe88ca5446c98c81bf4aa6240e659a41e17a8d
+- path: rules/cards/hdfc_tata_neu_plus.yaml
+  sha256: d8e558c995b53183b67f9b9fc38a186c3aa3878d749f64be8e68fa1246f1db62
+- path: rules/cards/icici_amazon_pay.yaml
+  sha256: 68cfcb3353e5532d85197137e17eddede54dca365cdf903c367e2caabb41d413
+- path: rules/cards/icici_coral.yaml
+  sha256: bde505b5c06ac25f5cf3781a9824206d07dfd05d0e478af73685f07a7defc6b3
+- path: rules/cards/icici_emeralde.yaml
+  sha256: be4a6b7eb2d3335c2207b8b7f38893302d17a1c31f3c3146da86d80ab7b0a842
+- path: rules/cards/icici_sapphiro.yaml
+  sha256: 1117bcdfcce49b0da5f2412d02bfa7c987393d2e8865a1a8f9cb6662d09e1bac
+- path: rules/cards/idfc_first_classic.yaml
+  sha256: d1f9682a7609aa57baf2785881451458cf1df7e88c0762073ca1b9619be0a643
+- path: rules/cards/idfc_first_millennia.yaml
+  sha256: 493e2b934b12acb8c41a0c3054d4a069f7da21c7ae103659ea7364439bd90739
+- path: rules/cards/idfc_first_select.yaml
+  sha256: 1a47fc26449630181d5963a6769b60817903c9ea6feb40774b4523de840fec39
+- path: rules/cards/idfc_first_wealth.yaml
+  sha256: a20c2d4aff1ad86e3747a2231e6a799398b18053f879aba19b8f683e9589dde1
+- path: rules/cards/kotak_811.yaml
+  sha256: 53bb2378563ae98d8b9f4213bed25d4ad5b4ef09142ad611385bf843b841d4b9
+- path: rules/cards/sbi_bpcl_octane.yaml
+  sha256: ae718b9da211479dd1375b5e30fc3ec83886b6c840ecb862e8cc95004ff3b6b3
+- path: rules/cards/sbi_cashback.yaml
+  sha256: d174f3b22fc0f73b596f63f3dc2f42f52ecc2b3907b46ee155338aed923bbe86
+- path: rules/cards/sbi_elite.yaml
+  sha256: 4e595d56c3ba0732e383ca7333285c9de7d4ec6adbe07005f1fb20bf2c060137
+- path: rules/cards/sbi_simplyclick.yaml
+  sha256: 4041d4424e82bbe3c19ed52aebd3b45c2c248006ffac2e5f49e3871dc20ca010
+- path: rules/cards/yes_kiwi.yaml
+  sha256: aede20031e97fb6b9a75e1d547ccf3fbdeb45aaa38f48800a280b797220d218a

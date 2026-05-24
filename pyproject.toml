@@ -15,5 +15,20 @@ dependencies = [
   "jsonschema>=4.0",
 ]
 
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["stmtforge_cards_db*"]
+
+[tool.setuptools.package-data]
+stmtforge_cards_db = [
+  "rules/*.yaml",
+  "rules/cards/*.yaml",
+  "schemas/*.json",
+]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]

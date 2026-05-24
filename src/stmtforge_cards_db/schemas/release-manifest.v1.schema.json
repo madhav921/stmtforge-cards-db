@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/madhav921/stmtforge-cards-db/schemas/release-manifest.v1.schema.json",
+  "title": "StmtForge Cards DB Release Manifest v1",
+  "type": "object",
+  "required": ["version", "channel", "schema_version", "min_stmtforge_core", "generated_at", "files"],
+  "properties": {
+    "version": { "type": "string" },
+    "channel": { "type": "string", "enum": ["stable", "beta"] },
+    "schema_version": { "type": "string" },
+    "min_stmtforge_core": { "type": "string" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "sha256"],
+        "properties": {
+          "path": { "type": "string" },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
