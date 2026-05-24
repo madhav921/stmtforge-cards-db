@@ -1,0 +1,91 @@
+id: sbi_cashback
+issuer: SBI Card
+name: "SBI Card Cashback"
+network: Visa
+annual_fee: 999
+joining_fee: 999
+reward_currency: cashback
+reward_unit_value: 1.0
+
+fee_waiver:
+  type: spend_threshold
+  annual_spend: 200000
+
+categories:
+  "Shopping":
+    earn_rate: 0.05
+    raw: "5% cashback on all online transactions"
+    cap_monthly_inr: 5000
+
+  "Food & Dining":
+    earn_rate: 0.05
+    raw: "5% cashback on online food ordering"
+    cap_monthly_inr: 5000
+
+  "Groceries":
+    earn_rate: 0.05
+    raw: "5% cashback on online grocery"
+    cap_monthly_inr: 5000
+
+  "Entertainment":
+    earn_rate: 0.05
+    raw: "5% cashback on online entertainment"
+    cap_monthly_inr: 5000
+
+  "Subscriptions":
+    earn_rate: 0.05
+    raw: "5% cashback on online subscriptions"
+    cap_monthly_inr: 5000
+
+  "Utilities":
+    earn_rate: 0.05
+    raw: "5% cashback on online utility payments"
+    cap_monthly_inr: 5000
+
+  "Travel":
+    earn_rate: 0.05
+    raw: "5% cashback on online travel bookings"
+    cap_monthly_inr: 5000
+
+  "Transport":
+    earn_rate: 0.01
+    raw: "1% cashback on offline transport (fuel excluded)"
+    cap_monthly_inr: null
+
+  "Health":
+    earn_rate: 0.01
+    raw: "1% cashback"
+    cap_monthly_inr: null
+
+  "Insurance":
+    earn_rate: 0.01
+    raw: "1% cashback"
+    cap_monthly_inr: null
+
+  Others:
+    earn_rate: 0.01
+    raw: "1% cashback on offline/other transactions"
+    cap_monthly_inr: null
+
+excluded_categories:
+  - "Payments & Transfers"
+  - "EMI & Loans"
+  - "Insurance"
+
+tags: ['cashback', 'online']
+
+benefits:
+  domestic_lounge_per_year: 0
+  international_lounge_per_year: 0
+  fuel_surcharge_waiver: true
+  zero_forex_markup: false
+
+notes: >
+  One of the best flat-rate online cashback cards in India. 5% on ALL online
+  transactions (no partner restriction) with a generous ₹5000/month cap
+  (hit only at ₹1L/month online spend). Cashback is auto-credited to statement.
+  Does not earn on EMI, wallet loads, rent, insurance, fuel, or utility payments
+  made via offline POS.
+
+last_verified: "2026-05-01"
+source_url: "https://www.sbicard.com/en/personal/credit-cards/cashback/sbi-card-cashback.page"

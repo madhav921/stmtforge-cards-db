@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/madhav921/stmtforge-cards-db/schemas/card-rule.v1.schema.json",
+  "title": "StmtForge Card Rule v1",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "issuer",
+    "network",
+    "annual_fee",
+    "joining_fee",
+    "reward_currency",
+    "reward_unit_value",
+    "categories",
+    "last_verified",
+    "source_url"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "name": { "type": "string", "minLength": 3 },
+    "issuer": { "type": "string", "minLength": 2 },
+    "network": { "type": "string", "enum": ["Visa", "Mastercard", "RuPay", "Amex", "Diners"] },
+    "annual_fee": { "type": "number", "minimum": 0 },
+    "joining_fee": { "type": "number", "minimum": 0 },
+    "reward_currency": { "type": "string", "enum": ["cashback", "points", "miles", "neucoins", "coins"] },
+    "reward_unit_value": { "type": "number", "exclusiveMinimum": 0 },
+    "excluded_categories": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "categories": {
+      "type": "object",
+      "minProperties": 1,
+      "required": ["Others"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["earn_rate", "raw"],
+        "properties": {
+          "earn_rate": { "type": "number", "minimum": 0, "maximum": 1 },
+          "raw": { "type": "string" },
+          "cap_monthly_inr": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+          "merchant_overrides": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "required": ["earn_rate", "raw"],
+              "properties": {
+                "earn_rate": { "type": "number", "minimum": 0, "maximum": 1 },
+                "raw": { "type": "string" },
+                "cap_monthly_inr": { "type": ["number", "null"], "exclusiveMinimum": 0 }
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "fee_waiver": {
+      "type": "object",
+      "properties": {
+        "type": { "type": "string", "enum": ["spend_threshold"] },
+        "annual_spend": { "type": "number", "exclusiveMinimum": 0 },
+        "excluded_categories": {
+          "type": "array",
+          "items": { "type": "string" },
+          "uniqueItems": true
+        }
+      },
+      "required": ["type", "annual_spend"],
+      "additionalProperties": true
+    },
+    "milestones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["spend_threshold_inr", "period_months", "bonus_value_inr"],
+        "properties": {
+          "spend_threshold_inr": { "type": "number", "exclusiveMinimum": 0 },
+          "period_months": { "type": "integer", "minimum": 1 },
+          "bonus_value_inr": { "type": "number", "exclusiveMinimum": 0 },
+          "description": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "benefits": {
+      "type": "object",
+      "properties": {
+        "domestic_lounge_per_year": { "type": "integer", "minimum": 0 },
+        "international_lounge_per_year": { "type": "integer", "minimum": 0 },
+        "fuel_surcharge_waiver": { "type": "boolean" },
+        "zero_forex_markup": { "type": "boolean" }
+      },
+      "additionalProperties": true
+    },
+    "benefit_notes": { "type": "string" },
+    "notes": { "type": "string" },
+    "last_verified": { "type": "string", "format": "date" },
+    "source_url": { "type": "string", "format": "uri" }
+  },
+  "additionalProperties": true
+}
