@@ -15,37 +15,32 @@ categories:
   "Shopping":
     earn_rate: 0.05
     raw: "5% cashback on all online transactions"
-    cap_monthly_inr: 5000
+    cap_monthly_inr: 2000
 
   "Food & Dining":
     earn_rate: 0.05
     raw: "5% cashback on online food ordering"
-    cap_monthly_inr: 5000
+    cap_monthly_inr: 2000
 
   "Groceries":
     earn_rate: 0.05
     raw: "5% cashback on online grocery"
-    cap_monthly_inr: 5000
+    cap_monthly_inr: 2000
 
   "Entertainment":
     earn_rate: 0.05
     raw: "5% cashback on online entertainment"
-    cap_monthly_inr: 5000
+    cap_monthly_inr: 2000
 
   "Subscriptions":
     earn_rate: 0.05
     raw: "5% cashback on online subscriptions"
-    cap_monthly_inr: 5000
-
-  "Utilities":
-    earn_rate: 0.05
-    raw: "5% cashback on online utility payments"
-    cap_monthly_inr: 5000
+    cap_monthly_inr: 2000
 
   "Travel":
     earn_rate: 0.05
     raw: "5% cashback on online travel bookings"
-    cap_monthly_inr: 5000
+    cap_monthly_inr: 2000
 
   "Transport":
     earn_rate: 0.01
@@ -71,6 +66,8 @@ excluded_categories:
   - "Payments & Transfers"
   - "EMI & Loans"
   - "Insurance"
+  - "Utilities"
+  - "Education"
 
 tags: ['cashback', 'online']
 
@@ -81,11 +78,10 @@ benefits:
   zero_forex_markup: false
 
 notes: >
-  One of the best flat-rate online cashback cards in India. 5% on ALL online
-  transactions (no partner restriction) with a generous ₹5000/month cap
-  (hit only at ₹1L/month online spend). Cashback is auto-credited to statement.
-  Does not earn on EMI, wallet loads, rent, insurance, fuel, or utility payments
-  made via offline POS.
+  5% on online spends at any merchant, 1% offline. SBI Card's own sheet caps cashback
+  at ₹4,000 per statement; since April 2026 the 5% part is reported to stop at ₹2,000.
+  Nothing on utilities, insurance, fuel, rent, wallets, education, jewellery,
+  railways or EMI. Caps here apply per category, so heavy users are still overstated.
 
-last_verified: "2026-05-01"
+last_verified: "2026-12-23"
 source_url: "https://www.sbicard.com/en/personal/credit-cards/cashback/sbi-card-cashback.page"

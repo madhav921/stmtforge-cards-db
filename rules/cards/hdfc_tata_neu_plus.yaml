@@ -13,72 +13,72 @@ fee_waiver:
 
 categories:
   "Shopping":
-    earn_rate: 0.05
-    raw: "5% NeuCoins on Tata brand shopping (Tata Cliq, Croma)"
+    earn_rate: 0.01
+    raw: "1% NeuCoins on non-Tata spends"
     cap_monthly_inr: null
     merchant_overrides:
       tata:
-        earn_rate: 0.05
-        raw: "5% NeuCoins on Tata brands"
+        earn_rate: 0.02
+        raw: "2% NeuCoins on Tata brands"
         cap_monthly_spend_inr: null
       croma:
-        earn_rate: 0.05
-        raw: "5% NeuCoins on Croma"
+        earn_rate: 0.02
+        raw: "2% NeuCoins on Croma"
         cap_monthly_spend_inr: null
 
   "Groceries":
-    earn_rate: 0.05
-    raw: "5% NeuCoins on BigBasket"
-    cap_monthly_inr: null
+    earn_rate: 0.01
+    raw: "1% NeuCoins on non-Tata spends"
+    cap_monthly_inr: 1000
     merchant_overrides:
       bigbasket:
-        earn_rate: 0.05
-        raw: "5% NeuCoins on BigBasket"
+        earn_rate: 0.02
+        raw: "2% NeuCoins on BigBasket"
         cap_monthly_spend_inr: null
 
   "Health":
-    earn_rate: 0.05
-    raw: "5% NeuCoins on 1mg (Tata 1mg)"
+    earn_rate: 0.01
+    raw: "1% NeuCoins on non-Tata spends"
     cap_monthly_inr: null
     merchant_overrides:
       "1mg":
-        earn_rate: 0.05
-        raw: "5% NeuCoins on Tata 1mg"
+        earn_rate: 0.02
+        raw: "2% NeuCoins on Tata 1mg"
         cap_monthly_spend_inr: null
 
   "Travel":
-    earn_rate: 0.05
-    raw: "5% NeuCoins on Air India, IHCL, Qmin"
+    earn_rate: 0.01
+    raw: "1% NeuCoins on non-Tata spends"
     cap_monthly_inr: null
     merchant_overrides:
       "air india":
-        earn_rate: 0.05
-        raw: "5% NeuCoins on Air India"
+        earn_rate: 0.02
+        raw: "2% NeuCoins on Air India"
         cap_monthly_spend_inr: null
 
   "Food & Dining":
-    earn_rate: 0.015
-    raw: "1.5% NeuCoins"
+    earn_rate: 0.01
+    raw: "1% NeuCoins on non-Tata spends"
     cap_monthly_inr: null
 
   "Transport":
-    earn_rate: 0.015
-    raw: "1.5% NeuCoins"
+    earn_rate: 0.01
+    raw: "1% NeuCoins on non-Tata spends"
     cap_monthly_inr: null
 
   "Entertainment":
-    earn_rate: 0.015
-    raw: "1.5% NeuCoins"
+    earn_rate: 0.01
+    raw: "1% NeuCoins on non-Tata spends"
     cap_monthly_inr: null
 
   "Utilities":
-    earn_rate: 0.015
-    raw: "1.5% NeuCoins"
+    earn_rate: 0.01
+    raw: "1% NeuCoins on non-Tata spends"
     cap_monthly_inr: null
 
   Others:
-    earn_rate: 0.015
-    raw: "1.5% NeuCoins on all other spends"
+    earn_rate: 0.01
+    raw: "1% NeuCoins on non-Tata spends"
     cap_monthly_inr: null
 
 excluded_categories:
@@ -94,9 +94,11 @@ benefits:
   zero_forex_markup: false
 
 notes: >
+  2% on Tata Neu and partner Tata brands, 1% elsewhere (non-EMI). A further 5% on
+  selected categories needs NeuPass and the Tata Neu app, and is not modelled here.
   NeuCoins are worth ₹1 only when redeemed on Tata ecosystem apps (Tata Cliq, BigBasket,
   1mg, Air India, IHCL hotels, Croma). If you don't use Tata brands, effective value
   drops significantly. Works on RuPay — compatible with UPI and most Indian merchants.
 
-last_verified: "2026-05-01"
+last_verified: "2026-12-23"
 source_url: "https://www.hdfcbank.com/personal/pay/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card"
